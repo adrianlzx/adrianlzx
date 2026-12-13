@@ -1,4 +1,4 @@
-# Olá! Eu sou Adrian Luiz 👋
+# Olá! Eu sou Adrian Luiz Saidel 👋
 
 Sou estudante de Engenharia de Software na UNIASSELVI e estou iniciando minha jornada na área de tecnologia.
 Atualmente, estou desenvolvendo meus conhecimentos em suporte técnico, redes de computadores e informática.
